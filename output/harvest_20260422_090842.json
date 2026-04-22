@@ -1,0 +1,149 @@
+{
+  "metadata": {
+    "version": "2.0.1",
+    "timestamp": 1776820122.3231318,
+    "datetime": "2026-04-22T09:08:42.323135",
+    "hostname": "ApophisdeMacBook-Pro.local",
+    "collector": "AppleDataHarvester"
+  },
+  "data": {
+    "system": {
+      "hostname": "ApophisdeMacBook-Pro.local",
+      "os_name": "Darwin",
+      "os_version": "12.7.6",
+      "kernel_version": "21.6.0",
+      "architecture": "x86_64",
+      "processor": "Intel(R) Core(TM) i7-4870HQ CPU @ 2.50GHz",
+      "cpu_cores": 8,
+      "total_memory_gb": 16.0,
+      "uptime_seconds": 11915332,
+      "timestamp": 1776820002.155294
+    },
+    "processes": {
+      "count": 3,
+      "list": [
+        {
+          "pid": 50017,
+          "name": "Firefox",
+          "user": "apophis",
+          "cpu_percent": 0.0,
+          "memory_percent": 0.0,
+          "memory_rss_mb": 3.04,
+          "status": "S",
+          "create_time": 0,
+          "cmdline": "Firefox GPU Helper"
+        },
+        {
+          "pid": 87234,
+          "name": "Terminal",
+          "user": "apophis",
+          "cpu_percent": 0.0,
+          "memory_percent": 0.1,
+          "memory_rss_mb": 10.72,
+          "status": "S",
+          "create_time": 0,
+          "cmdline": "Terminal"
+        },
+        {
+          "pid": 75351,
+          "name": "Safari",
+          "user": "apophis",
+          "cpu_percent": 0.0,
+          "memory_percent": 1.1,
+          "memory_rss_mb": 183.76,
+          "status": "S",
+          "create_time": 0,
+          "cmdline": "Safari"
+        }
+      ]
+    },
+    "network": {
+      "interfaces": [
+        {
+          "interface": "en0",
+          "ip_address": "192.168.0.100",
+          "netmask": "/24",
+          "mac_address": "",
+          "bytes_sent": 0,
+          "bytes_recv": 0,
+          "packets_sent": 0,
+          "packets_recv": 0
+        }
+      ]
+    },
+    "logs": {
+      "count": 0,
+      "entries": []
+    },
+    "disk": {
+      "502388": {
+        "filesystem": "/dev/disk1s5s1",
+        "size": "449Gi",
+        "used": "14Gi",
+        "available": "39Gi",
+        "use_percent": 27,
+        "mount_point": "502388"
+      },
+      "7": {
+        "filesystem": "/dev/disk1s4",
+        "size": "449Gi",
+        "used": "6.0Gi",
+        "available": "39Gi",
+        "use_percent": 14,
+        "mount_point": "7"
+      },
+      "1112": {
+        "filesystem": "/dev/disk1s2",
+        "size": "449Gi",
+        "used": "285Mi",
+        "available": "39Gi",
+        "use_percent": 1,
+        "mount_point": "1112"
+      },
+      "22": {
+        "filesystem": "/dev/disk1s6",
+        "size": "449Gi",
+        "used": "580Ki",
+        "available": "39Gi",
+        "use_percent": 1,
+        "mount_point": "22"
+      },
+      "1409279": {
+        "filesystem": "/dev/disk1s1",
+        "size": "449Gi",
+        "used": "388Gi",
+        "available": "39Gi",
+        "use_percent": 91,
+        "mount_point": "1409279"
+      },
+      "11": {
+        "filesystem": "/dev/disk4s1",
+        "size": "3.8Gi",
+        "used": "62Mi",
+        "available": "3.7Gi",
+        "use_percent": 2,
+        "mount_point": "11"
+      },
+      "824": {
+        "filesystem": "/dev/disk5s1",
+        "size": "197Mi",
+        "used": "165Mi",
+        "available": "32Mi",
+        "use_percent": 84,
+        "mount_point": "824"
+      },
+      "680": {
+        "filesystem": "/dev/disk2s2",
+        "size": "2.3Gi",
+        "used": "2.2Gi",
+        "available": "170Mi",
+        "use_percent": 93,
+        "mount_point": "680"
+      }
+    },
+    "build_executable_output": {
+      "error": "timeout",
+      "executable": "build/AppleDataHarvester"
+    }
+  }
+}

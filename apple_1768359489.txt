@@ -1,0 +1,30 @@
+=== 网站检查报告 ===
+网站名称: apple
+URL: https://www.apple.com
+检查时间: Wed Jan 14 10:58:09 CST 2026
+
+--- HTTP 状态 ---
+HTTP/2 200 
+server: Apple
+content-type: text/html; charset=utf-8
+x-frame-options: SAMEORIGIN
+x-xss-protection: 1; mode=block
+x-content-type-options: nosniff
+strict-transport-security: max-age=31536000; includeSubdomains; preload
+referrer-policy: no-referrer-when-downgrade
+content-security-policy: default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com
+cache-control: max-age=534
+expires: Wed, 14 Jan 2026 03:07:05 GMT
+date: Wed, 14 Jan 2026 02:58:11 GMT
+set-cookie: geo=CN; path=/; domain=.apple.com
+
+
+--- 页面标题 ---
+Apple
+
+--- DNS 信息 ---
+198.18.0.3
+
+--- SSL 证书信息 ---
+notBefore=Sep 11 18:37:53 2025 GMT
+notAfter=Mar 18 19:05:15 2026 GMT

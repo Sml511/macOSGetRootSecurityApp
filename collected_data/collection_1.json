@@ -1,0 +1,69 @@
+{
+  "metadata": {
+    "source_file": "apple_1768359489.txt",
+    "parse_time": "2026-01-14T11:10:14.195304",
+    "format_version": "1.0"
+  },
+  "website_check": {
+    "http_status": {
+      "protocol": "HTTP/2",
+      "status_code": 200,
+      "status_message": "",
+      "server": "Apple",
+      "content_type": "text/html; charset=utf-8",
+      "x_frame_options": "SAMEORIGIN",
+      "x_xss_protection": "1; mode=block",
+      "x_content_type_options": "nosniff",
+      "strict_transport_security": "max-age=31536000; includeSubdomains; preload",
+      "referrer_policy": "no-referrer-when-downgrade",
+      "content_security_policy": "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com",
+      "cache_control": "max-age=534",
+      "expires": "Wed, 14 Jan 2026 03:07:05 GMT",
+      "date": "Wed, 14 Jan 2026 02:58:11 GMT",
+      "set_cookie": "geo=CN; path=/; domain=.apple.com",
+      "raw_response": "HTTP/2 200"
+    },
+    "page_title": "Apple",
+    "dns_info": {
+      "records": [
+        {
+          "type": "A",
+          "value": "198.18.0.3",
+          "ttl": null
+        }
+      ],
+      "resolved_at": "2026-01-14T11:10:14.195506"
+    },
+    "ssl_info": {
+      "not_before": "Sep 11 18:37:53 2025 GMT",
+      "not_after": "Mar 18 19:05:15 2026 GMT"
+    },
+    "health_check": {
+      "overall_status": "HEALTHY",
+      "checks": {
+        "http": {
+          "status": "HEALTHY",
+          "message": "HTTP 200 OK",
+          "score": 40
+        },
+        "ssl": {
+          "status": "HEALTHY",
+          "message": "证书有效，剩余63天",
+          "score": 30
+        },
+        "dns": {
+          "status": "HEALTHY",
+          "message": "DNS解析成功，找到1条记录",
+          "score": 20
+        },
+        "title": {
+          "status": "HEALTHY",
+          "message": "页面标题: Apple...",
+          "score": 10
+        }
+      },
+      "score": 100,
+      "issues": []
+    }
+  }
+}

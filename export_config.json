@@ -1,0 +1,32 @@
+{
+  "harvester_module_path": "/Users/apophis/Desktop/AppleDataHarvester/build/AppleDataHarvester",
+  
+  "data_source": "database",
+  
+  "output_directory": "./data_exports",
+  "export_interval_minutes": 1,
+  "export_format": "csv",
+  "compress_output": false,
+  "timestamp_format": "%Y%m%d_%H%M%S",
+  "max_file_size_mb": 100,
+  "retention_days": 30,
+  
+  "database_path": "/Users/apophis/Desktop/AppleDataHarvester/harvester_data.db",
+  "table_name": "collected_data",
+  
+  "field_mapping": {
+    "timestamp": "采集时间",
+    "url": "目标网址",
+    "status": "状态码",
+    "content_length": "内容长度",
+    "response_time": "响应时间"
+  },
+  
+  "exclude_fields": [
+    "internal_id",
+    "raw_data",
+    "headers"
+  ],
+  
+  "batch_size": 1000
+}

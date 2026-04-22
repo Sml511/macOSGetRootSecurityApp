@@ -1,0 +1,64 @@
+2026-01-16 05:38:45,978 - __main__ - WARNING - 无法导入 AppleDataHarvester 模块: No module named '/path/to/your/appledataharvester'
+2026-01-16 05:38:45,978 - __main__ - INFO - 数据导出器初始化完成
+2026-01-16 05:38:45,978 - __main__ - INFO - 输出目录: data_exports
+2026-01-16 05:38:45,978 - __main__ - INFO - 导出间隔: 60 分钟
+2026-01-16 05:38:45,978 - __main__ - INFO - 数据源: database
+2026-01-16 05:38:45,978 - __main__ - INFO - 执行首次导出...
+2026-01-16 05:38:45,978 - __main__ - INFO - 开始导出数据...
+2026-01-16 05:38:45,978 - __main__ - ERROR - 数据库错误: unable to open database file
+2026-01-16 05:38:45,978 - __main__ - WARNING - 没有数据可导出
+2026-01-16 05:38:45,978 - __main__ - INFO - 定时导出已启动，每 60 分钟执行一次
+2026-01-16 05:40:13,431 - __main__ - WARNING - 无法导入 AppleDataHarvester 模块: No module named 'AppleDataHarvester'
+2026-01-16 05:40:13,432 - __main__ - INFO - 数据导出器初始化完成
+2026-01-16 05:40:13,432 - __main__ - INFO - 输出目录: data_exports
+2026-01-16 05:40:13,432 - __main__ - INFO - 导出间隔: 60 分钟
+2026-01-16 05:40:13,432 - __main__ - INFO - 数据源: database
+2026-01-16 05:40:13,432 - __main__ - INFO - 执行首次导出...
+2026-01-16 05:40:13,432 - __main__ - INFO - 开始导出数据...
+2026-01-16 05:40:13,432 - __main__ - ERROR - 数据库错误: unable to open database file
+2026-01-16 05:40:13,432 - __main__ - WARNING - 没有数据可导出
+2026-01-16 05:40:13,432 - __main__ - INFO - 定时导出已启动，每 60 分钟执行一次
+2026-01-16 05:41:23,778 - __main__ - WARNING - 无法导入 AppleDataHarvester 模块: No module named 'AppleDataHarvester'
+2026-01-16 05:41:23,778 - __main__ - INFO - 数据导出器初始化完成
+2026-01-16 05:41:23,778 - __main__ - INFO - 输出目录: data_exports
+2026-01-16 05:41:23,778 - __main__ - INFO - 导出间隔: 60 分钟
+2026-01-16 05:41:23,778 - __main__ - INFO - 数据源: database
+2026-01-16 05:41:23,778 - __main__ - INFO - 执行首次导出...
+2026-01-16 05:41:23,778 - __main__ - INFO - 开始导出数据...
+2026-01-16 05:41:23,778 - __main__ - ERROR - 数据库错误: unable to open database file
+2026-01-16 05:41:23,779 - __main__ - WARNING - 没有数据可导出
+2026-01-16 05:41:23,779 - __main__ - INFO - 定时导出已启动，每 60 分钟执行一次
+2026-01-16 05:42:31,973 - __main__ - WARNING - 无法导入 AppleDataHarvester 模块: No module named 'AppleDataHarvester'
+2026-01-16 05:42:31,973 - __main__ - INFO - 数据导出器初始化完成
+2026-01-16 05:42:31,973 - __main__ - INFO - 输出目录: data_exports
+2026-01-16 05:42:31,973 - __main__ - INFO - 导出间隔: 60 分钟
+2026-01-16 05:42:31,973 - __main__ - INFO - 数据源: database
+2026-01-16 05:42:31,973 - __main__ - INFO - 执行首次导出...
+2026-01-16 05:42:31,973 - __main__ - INFO - 开始导出数据...
+2026-01-16 05:42:31,974 - __main__ - ERROR - 数据库错误: no such table: collected_data
+2026-01-16 05:42:31,974 - __main__ - WARNING - 没有数据可导出
+2026-01-16 05:42:31,974 - __main__ - INFO - 定时导出已启动，每 60 分钟执行一次
+2026-01-16 05:45:34,075 - __main__ - INFO - 已加载配置文件: export_config.json
+2026-01-16 05:45:34,080 - __main__ - INFO - 数据库表 'collected_data' 已初始化
+2026-01-16 05:45:34,080 - __main__ - INFO - 数据导出器初始化完成
+2026-01-16 05:45:34,080 - __main__ - INFO - 数据库: /Users/apophis/Desktop/AppleDataHarvester/harvester_data.db
+2026-01-16 05:45:34,080 - __main__ - INFO - 输出目录: data_exports
+2026-01-16 05:45:34,080 - __main__ - INFO - 执行首次导出...
+2026-01-16 05:45:34,080 - __main__ - INFO - 开始导出数据...
+2026-01-16 05:45:34,080 - __main__ - WARNING - 没有数据可导出
+2026-01-16 05:45:34,081 - __main__ - INFO - 定时导出已启动，每 60 分钟执行一次
+2026-01-16 05:46:56,055 - __main__ - INFO - 已加载配置文件: export_config.json
+2026-01-16 05:46:56,056 - __main__ - INFO - 数据库表 'collected_data' 已初始化
+2026-01-16 05:46:56,056 - __main__ - INFO - 数据导出器初始化完成
+2026-01-16 05:46:56,057 - __main__ - INFO - 数据库: /Users/apophis/Desktop/AppleDataHarvester/harvester_data.db
+2026-01-16 05:46:56,057 - __main__ - INFO - 输出目录: data_exports
+2026-01-16 05:46:56,057 - __main__ - INFO - 执行首次导出...
+2026-01-16 05:46:56,057 - __main__ - INFO - 开始导出数据...
+2026-01-16 05:46:56,057 - __main__ - WARNING - 没有数据可导出
+2026-01-16 05:46:56,057 - __main__ - INFO - 定时导出已启动，每 1 分钟执行一次
+2026-01-16 05:47:56,239 - __main__ - INFO - 执行定时导出...
+2026-01-16 05:47:56,239 - __main__ - INFO - 开始导出数据...
+2026-01-16 05:47:56,240 - __main__ - WARNING - 没有数据可导出
+2026-01-16 05:48:56,411 - __main__ - INFO - 执行定时导出...
+2026-01-16 05:48:56,412 - __main__ - INFO - 开始导出数据...
+2026-01-16 05:48:56,412 - __main__ - WARNING - 没有数据可导出

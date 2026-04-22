@@ -1,0 +1,92 @@
+{
+    "collection_settings": {
+        "collection_interval": 300,
+        "enable_encryption": true,
+        "max_data_size_mb": 1024,
+        "retention_days": 30,
+        "enable_log_collection": true,
+        "enable_process_monitoring": true,
+        "enable_network_capture": false
+    },
+    
+    "whitelisted_applications": [
+        "Safari",
+        "Google Chrome",
+        "Firefox",
+        "Microsoft Edge",
+        "Opera",
+        "Brave Browser",
+        "Terminal",
+        "iTerm2",
+        "Visual Studio Code",
+        "Xcode",
+        "IntelliJ IDEA",
+        "PyCharm",
+        "Mail",
+        "Microsoft Outlook",
+        "Apple Mail",
+        "Messages",
+        "WhatsApp",
+        "Telegram",
+        "Signal",
+        "Discord",
+        "Slack",
+        "Microsoft Teams",
+        "Zoom",
+        "Skype",
+        "Webex",
+        "Adobe Creative Cloud",
+        "Photoshop",
+        "Illustrator",
+        "Premiere Pro",
+        "Final Cut Pro",
+        "Logic Pro",
+        "GarageBand",
+        "Docker",
+        "VMware Fusion",
+        "Parallels Desktop",
+        "VirtualBox",
+        "Dropbox",
+        "Google Drive",
+        "OneDrive",
+        "iCloud Drive"
+    ],
+    
+    "monitored_processes": [
+        "*"  // 监控所有进程
+    ],
+    
+    "network_settings": {
+        "capture_interfaces": ["en0", "en1"],
+        "capture_filter": "",
+        "max_packets": 10000,
+        "capture_timeout": 30
+    },
+    
+    "log_settings": {
+        "log_level": "INFO",
+        "max_log_size_mb": 100,
+        "log_retention_days": 7,
+        "enable_debug_logs": false
+    },
+    
+    "encryption_settings": {
+        "algorithm": "AES_256_GCM",
+        "key_file": "encryption_key.bin",
+        "key_rotation_days": 90
+    },
+    
+    "system_settings": {
+        "run_as_service": false,
+        "start_on_boot": false,
+        "minimize_to_tray": true,
+        "notify_on_errors": true
+    },
+    
+    "filter_settings": {
+        "exclude_system_processes": true,
+        "exclude_kernel_logs": true,
+        "min_process_cpu": 0.1,
+        "min_process_memory": 1.0
+    }
+}

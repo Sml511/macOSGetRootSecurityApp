@@ -1,0 +1,47 @@
+{
+  "version": "2.0.0",
+  "collection": {
+    "interval_seconds": 60,
+    "max_runtime_hours": 24,
+    "max_iterations": 0
+  },
+  "sources": {
+    "system_info": true,
+    "process_list": true,
+    "network_info": true,
+    "unified_logs": {
+      "enabled": true,
+      "predicate": "eventType == logEvent",
+      "max_entries": 100,
+      "lookback_minutes": 5,
+      "level": "default"
+    },
+    "disk_usage": true
+  },
+  "filters": {
+    "whitelisted_apps": [
+      "Terminal",
+      "Safari",
+      "Google Chrome",
+      "Firefox",
+      "Activity Monitor",
+      "Console"
+    ],
+    "blacklisted_apps": [],
+    "min_cpu_percent": 0.0,
+    "min_memory_percent": 0.0
+  },
+  "output": {
+    "format": "json",
+    "directory": "output",
+    "filename_pattern": "harvest_{timestamp}.json",
+    "pretty_print": true,
+    "compress": false
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "logs/harvester.log",
+    "max_size_mb": 10,
+    "backup_count": 3
+  }
+}

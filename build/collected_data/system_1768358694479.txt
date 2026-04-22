@@ -1,0 +1,5 @@
+=== 系统信息 ===
+时间戳: 1768358694479
+主机名: ApophisdeMacBook-Pro.local
+系统版本: 12.7.6
+CPU: Intel(R) Core(TM) i7-4870HQ CPU @ 2.50GHz
